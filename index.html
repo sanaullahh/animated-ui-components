@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Components — Animated</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ SIDEBAR ░░ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__header">
+      <div class="sidebar__logo">
+        <div class="logo-icon">◈</div>
+        <span>Prism UI</span>
+      </div>
+      <button class="sidebar__close" id="sidebarClose" aria-label="Close sidebar">✕</button>
+    </div>
+
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-label">Main</div>
+      <a href="#" class="sidebar__link active">
+        <span class="sidebar__link-icon">⬡</span> Dashboard
+      </a>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">◎</span> Analytics
+      </a>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">⬠</span> Projects
+      </a>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">◉</span> Tasks
+        <span class="sidebar__badge">12</span>
+      </a>
+
+      <div class="sidebar__section-label">Settings</div>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">◈</span> Preferences
+      </a>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">◌</span> Integrations
+      </a>
+      <a href="#" class="sidebar__link">
+        <span class="sidebar__link-icon">◍</span> Security
+      </a>
+    </nav>
+
+    <div class="sidebar__footer">
+      <div class="sidebar__user">
+        <div class="sidebar__avatar">SA</div>
+        <div class="sidebar__user-info">
+          <span class="sidebar__user-name">Sanaullah</span>
+          <span class="sidebar__user-role">Frontend Dev</span>
+        </div>
+        <span class="sidebar__user-dot"></span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sidebar overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ░░ MAIN CONTENT ░░ -->
+  <main class="main" id="main">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <button class="topbar__menu" id="sidebarOpen" aria-label="Open sidebar">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="topbar__title">
+        <h1>Animated UI Components</h1>
+        <p>Modal · Sidebar · Accordion</p>
+      </div>
+      <div class="topbar__badge">Task 2 ✦</div>
+    </header>
+
+    <!-- Content -->
+    <div class="content">
+
+      <!-- ── MODAL SECTION ── -->
+      <section class="demo-section">
+        <div class="demo-section__header">
+          <div class="chip">Component 01</div>
+          <h2>Modal</h2>
+          <p>Animated overlay dialog with backdrop blur, smooth entrance and exit transitions.</p>
+        </div>
+
+        <div class="demo-row">
+          <button class="btn btn--primary" data-modal="modal-info">
+            ◈ Info Modal
+          </button>
+          <button class="btn btn--danger" data-modal="modal-confirm">
+            ⚠ Confirm Modal
+          </button>
+          <button class="btn btn--ghost" data-modal="modal-form">
+            ✎ Form Modal
+          </button>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- ── ACCORDION SECTION ── -->
+      <section class="demo-section">
+        <div class="demo-section__header">
+          <div class="chip">Component 02</div>
+          <h2>Accordion</h2>
+          <p>Smooth expanding panels with animated chevrons and staggered open states.</p>
+        </div>
+
+        <div class="accordion" id="accordion">
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span class="accordion__icon">◈</span>
+              <span class="accordion__question">What is Framer Motion?</span>
+              <span class="accordion__chevron">›</span>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Framer Motion is a production-ready motion library for React. It makes animating components dead simple with a declarative API. You describe <em>what</em> you want to animate, not <em>how</em> — and it handles the rest, including spring physics, gestures, and layout animations.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span class="accordion__icon">◎</span>
+              <span class="accordion__question">How do CSS transitions differ from JS animations?</span>
+              <span class="accordion__chevron">›</span>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                CSS transitions are GPU-accelerated and great for simple state changes. JavaScript animations (via GSAP, Framer Motion, or the Web Animations API) offer far more control — sequencing, spring physics, scroll-linked animations, and dynamic values computed at runtime.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span class="accordion__icon">⬡</span>
+              <span class="accordion__question">When should I use a Modal vs a Drawer?</span>
+              <span class="accordion__chevron">›</span>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Use a <strong>Modal</strong> for short, focused interactions that require a decision before continuing — confirmations, alerts, quick forms. Use a <strong>Drawer/Sidebar</strong> for secondary navigation or settings that the user may open and close frequently without interrupting their main workflow.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span class="accordion__icon">◉</span>
+              <span class="accordion__question">What makes a good UI animation?</span>
+              <span class="accordion__chevron">›</span>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Good animations are fast (under 300ms for most transitions), purposeful (they guide attention or explain spatial relationships), and never block the user. Bad animations are slow, decorative-only, or repeat every time the user performs an action.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- ── SIDEBAR TRIGGER SECTION ── -->
+      <section class="demo-section">
+        <div class="demo-section__header">
+          <div class="chip">Component 03</div>
+          <h2>Sidebar</h2>
+          <p>Slide-in navigation panel with overlay, staggered link animations and active states.</p>
+        </div>
+        <div class="demo-row">
+          <button class="btn btn--primary" id="sidebarOpenBtn">
+            ☰ Open Sidebar
+          </button>
+          <div class="sidebar-hint">
+            — or tap the ☰ icon in the top-left
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </main>
+
+
+  <!-- ░░ MODALS ░░ -->
+
+  <!-- Info Modal -->
+  <div class="modal-overlay" id="modal-info" role="dialog" aria-modal="true" aria-labelledby="modal-info-title">
+    <div class="modal">
+      <div class="modal__header modal__header--info">
+        <div class="modal__icon">◈</div>
+        <button class="modal__close" data-close="modal-info">✕</button>
+      </div>
+      <div class="modal__body">
+        <h3 id="modal-info-title">Component Info</h3>
+        <p>This modal was built with pure CSS transitions and vanilla JavaScript. The backdrop uses <code>backdrop-filter: blur()</code> for the frosted glass effect, while the panel uses a <code>cubic-bezier</code> spring-like curve for entrance and exit.</p>
+        <div class="modal__code">
+          <span class="code-keyword">transition</span>: transform 0.35s <span class="code-value">cubic-bezier(0.34, 1.56, 0.64, 1)</span>;
+        </div>
+      </div>
+      <div class="modal__footer">
+        <button class="btn btn--ghost btn--sm" data-close="modal-info">Dismiss</button>
+        <button class="btn btn--primary btn--sm" data-close="modal-info">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div class="modal-overlay" id="modal-confirm" role="dialog" aria-modal="true" aria-labelledby="modal-confirm-title">
+    <div class="modal">
+      <div class="modal__header modal__header--danger">
+        <div class="modal__icon">⚠</div>
+        <button class="modal__close" data-close="modal-confirm">✕</button>
+      </div>
+      <div class="modal__body">
+        <h3 id="modal-confirm-title">Delete this item?</h3>
+        <p>This action cannot be undone. The item and all its associated data will be permanently removed from the system.</p>
+      </div>
+      <div class="modal__footer">
+        <button class="btn btn--ghost btn--sm" data-close="modal-confirm">Cancel</button>
+        <button class="btn btn--danger btn--sm" id="confirmDeleteBtn">Yes, Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form Modal -->
+  <div class="modal-overlay" id="modal-form" role="dialog" aria-modal="true" aria-labelledby="modal-form-title">
+    <div class="modal modal--wide">
+      <div class="modal__header modal__header--neutral">
+        <div class="modal__icon">✎</div>
+        <button class="modal__close" data-close="modal-form">✕</button>
+      </div>
+      <div class="modal__body">
+        <h3 id="modal-form-title">Quick Add Task</h3>
+        <p>Fill in the details below to add a new task to your board.</p>
+        <div class="form-group">
+          <label>Task name</label>
+          <input type="text" class="form-input" placeholder="e.g. Design landing page" />
+        </div>
+        <div class="form-group">
+          <label>Priority</label>
+          <div class="form-pills">
+            <button class="pill active">Low</button>
+            <button class="pill">Medium</button>
+            <button class="pill">High</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Notes</label>
+          <textarea class="form-input form-textarea" placeholder="Optional notes..."></textarea>
+        </div>
+      </div>
+      <div class="modal__footer">
+        <button class="btn btn--ghost btn--sm" data-close="modal-form">Cancel</button>
+        <button class="btn btn--primary btn--sm" id="formSubmitBtn">Add Task ✦</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
