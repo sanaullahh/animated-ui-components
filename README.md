@@ -4,7 +4,7 @@ Animated UI components built with HTML, CSS and JavaScript. Includes Modal, Side
 A collection of animated, reusable UI components built with vanilla HTML, CSS, and JavaScript — submitted as **Task 2 (Beginner)** of the Nexe-Agent Frontend Developer Internship.
 
 ## 🔗 Live Demo
-[[View on Netlify](YOUR_NETLIFY_LINK_HERE)](https://cute-froyo-4ebd5e.netlify.app/)
+https://responseivelandingpage.netlify.app/
 
 ## ✦ Components Built
 
